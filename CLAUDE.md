@@ -5,7 +5,7 @@ A model writes one briefing a day; GitHub Actions validates, commits and publish
 so the validators are the editor. Repo: NoelM74/china-logistics-daily.
 
 ## Commands
-- `npm test` runs the 19 guard tests for the publish gate. Run it after touching `scripts/lib/validate.mjs`.
+- `npm test` runs the guard tests for the publish gate. Run it after touching `scripts/lib/validate.mjs`.
 - `npm run content:check` validates every committed briefing. `npm run build` then `npm run audit` checks the built site.
 - `npm run briefing:dry` runs the whole pipeline without writing. `npm run bake-off` scores models (needs `NVIDIA_API_KEY`).
 
@@ -14,7 +14,7 @@ so the validators are the editor. Repo: NoelM74/china-logistics-daily.
 - `daily-briefing.yml` has three cron slots (16:17, 18:43, 21:29 UTC). GitHub starts them late. The generator is
   idempotent: the first slot to write the day's file wins, the rest exit.
 - Writer is chosen by repo **variables**, not code: `BRIEFING_PROVIDER`, `BRIEFING_MODEL` (comma list, tried in order),
-  `BRIEFING_FALLBACK`. Provider code is `scripts/lib/llm.mjs`. Today: NVIDIA, Gemma 4 then DeepSeek V4.1 Flash.
+  `BRIEFING_FALLBACK`. Provider code is `scripts/lib/llm.mjs`. NVIDIA first (Qwen 4), then OpenRouter, then Anthropic.
 - Free NVIDIA models get withdrawn without notice. `model-watch.yml` checks daily and opens a `model-watch` issue.
 - `pipeline-failure` issues open and close themselves (alarm job in `daily-briefing.yml`).
 

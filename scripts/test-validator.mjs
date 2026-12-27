@@ -185,6 +185,22 @@ const CASES = [
     /faq 1: answer is/,
   ],
   [
+    'story that opens with a months-old event is rejected',
+    (b) => {
+      b.stories[0].whatHappened = `In mid-May, carriers cut their rates. ${b.stories[0].whatHappened}`;
+      return b;
+    },
+    /3 months old/,
+  ],
+  [
+    'story that opens with the current month passes',
+    (b) => {
+      b.stories[0].whatHappened = `In late August, carriers cut their rates. ${b.stories[0].whatHappened}`;
+      return b;
+    },
+    null,
+  ],
+  [
     'too few content hooks is rejected',
     (b) => {
       b.contentHooks = b.contentHooks.slice(0, 3);

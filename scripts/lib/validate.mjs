@@ -136,6 +136,17 @@ export function wordCount(b) {
   return words(proseOf(b));
 }
 
+const MONTHS = 'January February March April May June July August September October November December'.split(' ');
+
+/**
+ * Months between the edition and a story that opens "In mid-August, ...", else 0.
+ * shortcut: reads only the opening words, extend if old news gets in another way.
+ */
+function openingAgeMonths(text, date) {
+  const m = String(text).match(new RegExp(`^(?:In|On|By|During)\\s+(?:early|mid|late)?[-\\s]*(?:\\d{1,2}\\s+)?(${MONTHS.join('|')})\\b`));
+  return m ? (Number(date.slice(5, 7)) - 1 - MONTHS.indexOf(m[1]) + 12) % 12 : 0;
+}
+
 export function validateBriefing(briefing, { allowedUrls, allowedTags, date, strict = true }) {
   const e = [];
   const b = briefing;
@@ -232,6 +243,11 @@ export function validateBriefing(briefing, { allowedUrls, allowedTags, date, str
     const minWhy = strict ? 100 : 45;
     if (typeof s?.whatHappened === 'string' && words(s.whatHappened) < minWhat)
       e.push(`${at}: whatHappened is too thin (${words(s.whatHappened)} words, minimum ${minWhat})`);
+    // 27 December 2026 told readers to act "right now" on August freight rates
+    // taken from a year-in-review article. 10 or 11 months means a future date.
+    const age = openingAgeMonths(s?.whatHappened, date);
+    if (age >= 2 && age <= 9)
+      e.push(`${at}: the event is ${age} months old, so it is not news. Drop this story and use a different candidate. Do not just reword the opening.`);
     if (typeof s?.whyItMatters === 'string' && words(s.whyItMatters) < minWhy)
       e.push(`${at}: whyItMatters is too thin (${words(s.whyItMatters)} words, minimum ${minWhy})`);
   });

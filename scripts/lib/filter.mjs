@@ -99,7 +99,9 @@ export function selectCandidates({ items, keywords, windowHours, recentlyCovered
   const seenUrls = new Set(recentlyCovered.urls.map(normaliseUrl));
   const seenTitles = recentlyCovered.titles;
 
-  const inWindow = items.filter((i) => withinWindow(i, windowHours));
+  // Year-in-review pieces are new articles about old events, and read as news.
+  const isReview = (i) => /year[- ]in[- ]review|look(?:ing)? back|\bin 20\d\d$/i.test(i.title.trim());
+  const inWindow = items.filter((i) => withinWindow(i, windowHours) && !isReview(i));
 
   const scored = inWindow
     .map((i) => ({ ...i, score: relevanceScore(i, keywords) }))
