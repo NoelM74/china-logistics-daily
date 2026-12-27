@@ -79,7 +79,7 @@ jobs:
           #
           #   BRIEFING_PROVIDER   nvidia | anthropic         (default anthropic)
           #   BRIEFING_MODEL      e.g. z-ai/glm-5.3          (default per provider)
-          #   BRIEFING_FALLBACK   anthropic | nvidia | blank (default blank)
+          #   BRIEFING_FALLBACK   comma list, e.g. openrouter,anthropic (default blank)
           #
           # The fallback is only called when the first choice cannot produce a
           # briefing that validates, so on a good day it costs nothing.
@@ -88,6 +88,7 @@ jobs:
           BRIEFING_FALLBACK: ${{ vars.BRIEFING_FALLBACK }}
           BRIEFING_FALLBACK_MODEL: ${{ vars.BRIEFING_FALLBACK_MODEL }}
           NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           # Per-call ceiling for the free tier: 20 minutes, because a reasoning
           # model writing 32,000 tokens on a queued free tier is slow, and a
           # cap still stops one stalled call eating the whole job.

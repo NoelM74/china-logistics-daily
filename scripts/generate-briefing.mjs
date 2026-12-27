@@ -31,8 +31,8 @@ const CONTENT_DIR = path.join(ROOT, 'src', 'content', 'briefings');
 
 /*
  * Who writes the briefing. BRIEFING_PROVIDER is "nvidia" (the free
- * build.nvidia.com catalogue) or "anthropic" (Claude). BRIEFING_FALLBACK names
- * a second provider, used only when the first cannot produce a briefing that
+ * build.nvidia.com catalogue) or "anthropic" (Claude). BRIEFING_FALLBACK is a
+ * comma list of further providers, used only when the first cannot produce a briefing that
  * validates, so a free tier with no SLA cannot cost a day of the archive.
  */
 // `||`, not `??`, throughout: an unset GitHub repository variable reaches the
@@ -310,9 +310,10 @@ async function main() {
 
   const chain = [
     ...primary.map((model) => ({ name: PROVIDER, model })),
-    ...(FALLBACK && FALLBACK !== PROVIDER
-      ? [{ name: FALLBACK, model: env('BRIEFING_FALLBACK_MODEL') || DEFAULT_MODELS[FALLBACK] }]
-      : []),
+    // BRIEFING_FALLBACK_MODEL, if set, applies to the first fallback only.
+    ...FALLBACK.split(',').map((n) => n.trim()).filter((n) => n && n !== PROVIDER).flatMap((name, i) =>
+      ((i === 0 && env('BRIEFING_FALLBACK_MODEL')) || DEFAULT_MODELS[name] || '').split(',').map((model) => ({ name, model: model.trim() })),
+    ),
   ];
 
   for (const [i, link] of chain.entries()) {
@@ -323,7 +324,7 @@ async function main() {
       // without writing a word. 32,000 leaves room for both. Claude keeps the
       // smaller budget, because the SDK refuses large non-streamed requests.
       const budget =
-        link.name === 'nvidia' ? Number(env('NVIDIA_MAX_TOKENS')) || 32000 : MAX_TOKENS;
+        link.name !== 'anthropic' ? Number(env('NVIDIA_MAX_TOKENS')) || 32000 : MAX_TOKENS;
       provider = createProvider(link.name, { model: link.model, maxTokens: budget });
     } catch (err) {
       log.warn(`${link.name}: ${String(err.message ?? err)}`);

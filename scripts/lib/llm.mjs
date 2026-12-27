@@ -6,7 +6,7 @@
  * providers, so generate-briefing.mjs deals in plain turns and never in
  * vendor-specific message shapes.
  *
- * Two providers:
+ * Three providers:
  *
  *   anthropic  Claude via the official SDK. Forces JSON with an assistant
  *              prefill, which is the most reliable trick available and the
@@ -18,7 +18,11 @@
  *              models are reasoning models that narrate their working before
  *              answering, so that is stripped before the JSON is extracted.
  *
- * BRIEFING_PROVIDER picks one. BRIEFING_FALLBACK names a second, tried only
+ *   openrouter Free models on openrouter.ai, same wire format as nvidia. Its
+ *              openrouter/free id picks any free model that is up, so the list
+ *              cannot go completely dead the way NVIDIA's did in November 2026.
+ *
+ * BRIEFING_PROVIDER picks one. BRIEFING_FALLBACK lists others, tried in order
  * when the first cannot produce anything usable: a free tier with no SLA is a
  * fine way to write a newspaper and a poor way to guarantee one.
  */
@@ -48,6 +52,7 @@ export const DEFAULT_MODELS = {
   // with no slop and no invented sources; DeepSeek V4.1 Flash writes but long.
   // BRIEFING_MODEL overrides this list.
   nvidia: 'google/gemma-4-31b-it,deepseek-ai/deepseek-v4.1-flash',
+  openrouter: 'google/gemma-4-31b-it:free,z-ai/glm-5.3:free,openrouter/free',
 };
 
 /**
@@ -111,9 +116,13 @@ class AnthropicProvider {
   }
 }
 
-class NvidiaProvider {
-  constructor({ apiKey, model, maxTokens, temperature }) {
-    this.name = 'nvidia';
+/** NVIDIA and OpenRouter: both speak the OpenAI chat format. */
+class OpenAICompatibleProvider {
+  constructor({ name, label, baseUrl, noReasoning, apiKey, model, maxTokens, temperature }) {
+    this.name = name;
+    this.label = label;
+    this.baseUrl = baseUrl;
+    this.noReasoning = noReasoning;
     this.model = model;
     this.maxTokens = maxTokens;
     this.temperature = temperature;
@@ -129,7 +138,7 @@ class NvidiaProvider {
    * returns headers at once and then keeps bytes moving, reasoning included.
    */
   async complete({ system, turns }) {
-    const res = await undiciFetch(`${NVIDIA_BASE}/chat/completions`, {
+    const res = await undiciFetch(`${this.baseUrl}/chat/completions`, {
       dispatcher: patientAgent,
       method: 'POST',
       headers: {
@@ -156,7 +165,7 @@ class NvidiaProvider {
         // not use.
         ...(process.env.NVIDIA_THINKING?.trim() === 'on'
           ? {}
-          : { chat_template_kwargs: { enable_thinking: false, thinking: false } }),
+          : this.noReasoning),
       }),
       // A reasoning model on a busy free tier is slow. Generous on purpose: a
       // late briefing beats no briefing.
@@ -165,7 +174,7 @@ class NvidiaProvider {
 
     if (!res.ok) {
       const detail = (await res.text().catch(() => '')).slice(0, 400);
-      throw new Error(`NVIDIA ${res.status} ${res.statusText}: ${detail}`);
+      throw new Error(`${this.label} ${res.status} ${res.statusText}: ${detail}`);
     }
 
     let content = '';
@@ -191,6 +200,8 @@ class NvidiaProvider {
         } catch {
           continue; // a keep-alive or a split line; the next one will parse
         }
+        // OpenRouter reports an upstream failure inside a 200 stream.
+        if (evt.error) throw new Error(`${this.label} ${evt.error.code ?? ''}: ${evt.error.message ?? 'stream error'}`);
         const choice = evt.choices?.[0];
         // delta.reasoning_content is the model thinking aloud. It is never
         // part of the answer, so it is read past rather than collected.
@@ -230,7 +241,11 @@ export function createProvider(name, { model, maxTokens = 8000, temperature = 0.
   if (name === 'nvidia') {
     const apiKey = process.env.NVIDIA_API_KEY;
     if (!apiKey) throw new Error('NVIDIA_API_KEY is not set');
-    return new NvidiaProvider({
+    return new OpenAICompatibleProvider({
+      name,
+      label: 'NVIDIA',
+      baseUrl: NVIDIA_BASE,
+      noReasoning: { chat_template_kwargs: { enable_thinking: false, thinking: false } },
       apiKey,
       model: model ?? DEFAULT_MODELS.nvidia,
       maxTokens,
@@ -238,7 +253,22 @@ export function createProvider(name, { model, maxTokens = 8000, temperature = 0.
     });
   }
 
-  throw new Error(`unknown provider "${name}". Use "anthropic" or "nvidia".`);
+  if (name === 'openrouter') {
+    const apiKey = process.env.OPENROUTER_API_KEY;
+    if (!apiKey) throw new Error('OPENROUTER_API_KEY is not set');
+    return new OpenAICompatibleProvider({
+      name,
+      label: 'OpenRouter',
+      baseUrl: 'https://openrouter.ai/api/v1',
+      noReasoning: { reasoning: { enabled: false } },
+      apiKey,
+      model: model ?? DEFAULT_MODELS.openrouter.split(',')[0],
+      maxTokens,
+      temperature,
+    });
+  }
+
+  throw new Error(`unknown provider "${name}". Use "anthropic", "nvidia" or "openrouter".`);
 }
 
 /** Make the common auth and access failures self-explanatory in the log. */
@@ -266,6 +296,9 @@ export function explainApiError(err) {
   if (/NVIDIA 429/.test(msg)) {
     return 'NVIDIA rate limited the request. The free tier allows roughly 40 requests a minute.';
   }
+  if (/OpenRouter 40[13]/.test(msg)) return 'OPENROUTER_API_KEY was rejected. Make a new key at openrouter.ai/keys.';
+  if (/OpenRouter 429/.test(msg)) return 'OpenRouter rate limited the request. Free models have a daily cap.';
+  if (/OpenRouter/.test(msg)) return null;
   if (/timed out|TimeoutError/i.test(msg)) {
     return 'The model did not answer in time. Free-tier reasoning models queue under load; NVIDIA_TIMEOUT_MS raises the ceiling.';
   }

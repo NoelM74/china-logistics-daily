@@ -172,9 +172,9 @@ certainly spending the whole 8,000-token budget on reasoning. A larger
 |---|---|---|
 | `BRIEFING_PROVIDER` | `nvidia` | `anthropic` |
 | `BRIEFING_MODEL` | `z-ai/glm-5.3` | per provider |
-| `BRIEFING_FALLBACK` | `anthropic` | none |
+| `BRIEFING_FALLBACK` | `openrouter,anthropic` | none |
 
-Add `NVIDIA_API_KEY` as a repository *secret*. Keep `BRIEFING_FALLBACK=anthropic`:
+Add `NVIDIA_API_KEY` as a repository *secret*. For OpenRouter, add `OPENROUTER_API_KEY` too. Keep `anthropic` in `BRIEFING_FALLBACK`:
 the free tier has no SLA, and the fallback is only called on a day the first
 choice cannot produce a briefing that validates, so it costs nothing otherwise.
 

@@ -64,7 +64,8 @@ const DATE =
 const RUNS = Number(opt('runs') ?? 1);
 const MAX_TOKENS = Number(opt('max-tokens') ?? 8000);
 const MODELS = (opt('models')?.split(',').map((m) => m.trim()).filter(Boolean) ?? SHORTLIST).map(
-  (m) => ({ provider: 'nvidia', model: m }),
+  // "openrouter:google/gemma-4-31b-it:free" tests an OpenRouter model.
+  (m) => m.startsWith('openrouter:') ? { provider: 'openrouter', model: m.slice(11) } : { provider: 'nvidia', model: m },
 );
 if (flag('include-claude')) {
   MODELS.push({ provider: 'anthropic', model: 'claude-sonnet-4-5-20250929' });
@@ -133,7 +134,7 @@ function categorise(errors) {
 const MAX_ATTEMPTS = 3;
 
 /** "z-ai/glm-5.3" -> "z-ai_glm-5.3", safe as a file name. */
-const fileSlug = (model) => model.split('/').join('_');
+const fileSlug = (model) => model.replace(/[/:]/g, '_');
 
 async function score(entry, candidates, tagsFile, userPrompt, run) {
   const label = `${entry.model}${RUNS > 1 ? ` #${run}` : ''}`;
