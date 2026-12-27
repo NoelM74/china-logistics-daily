@@ -181,7 +181,7 @@ export function validateBriefing(briefing, { allowedUrls, allowedTags, date, str
    */
   if (b.title && b.title.length > MAX_TITLE) {
     e.push(
-      `title is ${b.title.length} chars, max ${MAX_TITLE}. Shorten it: "${b.title}"`,
+      `title is ${b.title.length} chars, max ${MAX_TITLE}. Replace "${b.title}" with a completely new title of 8 words or fewer.`,
     );
   }
   if (b.metaDescription && b.metaDescription.length > MAX_META)

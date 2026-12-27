@@ -137,7 +137,7 @@ class OpenAICompatibleProvider {
    * first bake-off for that reason, long before our own timeout. Streaming
    * returns headers at once and then keeps bytes moving, reasoning included.
    */
-  async complete({ system, turns }) {
+  async complete({ system, turns }, tries = 3) {
     const res = await undiciFetch(`${this.baseUrl}/chat/completions`, {
       dispatcher: patientAgent,
       method: 'POST',
@@ -171,6 +171,13 @@ class OpenAICompatibleProvider {
       // late briefing beats no briefing.
       signal: AbortSignal.timeout(Number(process.env.NVIDIA_TIMEOUT_MS) || 1_200_000),
     });
+
+    // Free models are often busy for a few seconds. Wait and ask again.
+    if (res.status === 429 && tries > 1) {
+      await res.text().catch(() => '');
+      await new Promise((r) => setTimeout(r, 30_000));
+      return this.complete({ system, turns }, tries - 1);
+    }
 
     if (!res.ok) {
       const detail = (await res.text().catch(() => '')).slice(0, 400);
@@ -207,6 +214,7 @@ class OpenAICompatibleProvider {
         // part of the answer, so it is read past rather than collected.
         if (typeof choice?.delta?.content === 'string') content += choice.delta.content;
         if (typeof choice?.delta?.reasoning_content === 'string') reasoningChars += choice.delta.reasoning_content.length;
+        if (typeof choice?.delta?.reasoning === 'string') reasoningChars += choice.delta.reasoning.length; // OpenRouter's name for it
         if (choice?.finish_reason) finish = choice.finish_reason;
         if (evt.usage) usage = evt.usage;
       }
@@ -260,7 +268,8 @@ export function createProvider(name, { model, maxTokens = 8000, temperature = 0.
       name,
       label: 'OpenRouter',
       baseUrl: 'https://openrouter.ai/api/v1',
-      noReasoning: { reasoning: { enabled: false } },
+      // Low, not off: GLM 5.3 answers 400 when reasoning is disabled.
+      noReasoning: { reasoning: { effort: 'low' } },
       apiKey,
       model: model ?? DEFAULT_MODELS.openrouter.split(',')[0],
       maxTokens,
@@ -297,7 +306,7 @@ export function explainApiError(err) {
     return 'NVIDIA rate limited the request. The free tier allows roughly 40 requests a minute.';
   }
   if (/OpenRouter 40[13]/.test(msg)) return 'OPENROUTER_API_KEY was rejected. Make a new key at openrouter.ai/keys.';
-  if (/OpenRouter 429/.test(msg)) return 'OpenRouter rate limited the request. Free models have a daily cap.';
+  if (/OpenRouter 429/.test(msg)) return `OpenRouter 429, busy model or daily cap: ${msg.slice(0, 400)}`;
   if (/OpenRouter/.test(msg)) return null;
   if (/timed out|TimeoutError/i.test(msg)) {
     return 'The model did not answer in time. Free-tier reasoning models queue under load; NVIDIA_TIMEOUT_MS raises the ceiling.';
