@@ -52,6 +52,7 @@ FACTUAL DISCIPLINE. This is the rule that matters most.
 - Never invent a number, a date, a percentage, a company name, a quotation, or an event.
 - If the source material does not give you a figure, do not produce one. Write around it.
 - If two sources disagree, say so in the story.
+- Check when each event happened, not only when the article was published. Year-in-review and explainer articles describe old events. Never present an event or rate more than 14 days before the briefing date as current, in a headline, tldr, bottomLine or advice. Give its date and say it is past, or leave the story out.
 - If a source is thin, write a shorter story rather than padding it with invention.
 - sourceUrl must be copied character for character from the candidate item you used. Never construct, shorten, guess or tidy a URL. A URL you did not copy is a failed run.
 - Do not write about anything that is not in the source material.

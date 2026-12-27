@@ -203,7 +203,8 @@ if (breadcrumbs.length) {
   });
 }
 
-const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph });
+// Model-written text lands here: escape < so it can never close the script tag.
+const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c');
 ---
 
 <title>{title}</title>
