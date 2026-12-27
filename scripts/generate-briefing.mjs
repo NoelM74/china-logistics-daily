@@ -221,6 +221,7 @@ async function main() {
    */
   async function attemptWith(provider, model) {
     const turns = [{ role: 'user', content: userPrompt }];
+    let previous = null;
 
     for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
       const { text, usage, stopReason, diagnostics } = await provider.complete({
@@ -270,10 +271,20 @@ async function main() {
 
       if (attempt < MAX_ATTEMPTS) {
         log.info('retrying once with the validation errors fed back');
-        turns.push(
-          { role: 'assistant', content: text },
-          { role: 'user', content: buildRetryPrompt(errors) },
-        );
+        if (text === previous) {
+          // Shown its own answer, Qwen 4 copied it back word for word. Start clean.
+          log.warn('model repeated its last answer, starting it afresh');
+          turns.splice(0, turns.length, {
+            role: 'user',
+            content: `${userPrompt}\n\nAn earlier draft was rejected for these faults. Avoid them:\n${errors.map((e) => `- ${e}`).join('\n')}`,
+          });
+        } else {
+          turns.push(
+            { role: 'assistant', content: text },
+            { role: 'user', content: buildRetryPrompt(errors) },
+          );
+        }
+        previous = text;
       }
     }
     return null;

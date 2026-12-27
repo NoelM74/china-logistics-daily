@@ -11,7 +11,7 @@
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { validateBriefing } from './lib/validate.mjs';
+import { validateBriefing, normaliseBriefing } from './lib/validate.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 // A fixed, hand-authored briefing, so the tests do not shift under a new
@@ -197,6 +197,14 @@ const CASES = [
     (b) => {
       b.stories[0].whatHappened = `In late August, carriers cut their rates. ${b.stories[0].whatHappened}`;
       return b;
+    },
+    null,
+  ],
+  [
+    'title two characters over is trimmed at its last clause',
+    (b) => {
+      b.title = 'US-China trade truce extended six months despite chip tensions';
+      return normaliseBriefing(b);
     },
     null,
   ],

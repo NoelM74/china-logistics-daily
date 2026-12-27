@@ -119,7 +119,21 @@ function proseOf(b) {
  * Titles are deliberately not trimmed: a truncated headline reads as broken,
  * so an over-long title still goes back to the model.
  */
+/**
+ * Drop the trailing clause of an over-long title: "... six months despite chip
+ * tensions" becomes "... six months". Two characters over cost a whole run on
+ * 27 December 2026. If no clean cut exists the title is left for the validator.
+ */
+function trimTitle(title) {
+  if (title.length <= MAX_TITLE) return title;
+  const cuts = [...title.matchAll(/,?\s+(?:despite|as|while|after|amid|before|but)\s|[,;:]\s/gi)]
+    .map((m) => title.slice(0, m.index))
+    .filter((t) => t.length >= 30 && t.length <= MAX_TITLE && /china/i.test(t));
+  return cuts.at(-1) ?? title;
+}
+
 export function normaliseBriefing(b, maxMeta = 155) {
+  if (typeof b?.title === 'string') b.title = trimTitle(b.title.trim());
   if (!b || typeof b.metaDescription !== 'string') return b;
   const clean = b.metaDescription.replace(/\s+/g, ' ').trim();
   if (clean.length <= maxMeta) {
