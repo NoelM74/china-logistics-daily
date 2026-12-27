@@ -82,7 +82,8 @@ async function readJson(file) {
 async function recentBriefings(limit = 7) {
   let files = [];
   try {
-    files = (await readdir(CONTENT_DIR)).filter((f) => f.endsWith('.json')).sort().reverse();
+    // Not the edition being written: a forced rewrite must not avoid its own stories.
+    files = (await readdir(CONTENT_DIR)).filter((f) => f.endsWith('.json') && f !== `${DATE}.json`).sort().reverse();
   } catch {
     return { urls: [], titles: [], headlines: [] };
   }
