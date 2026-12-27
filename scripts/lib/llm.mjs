@@ -50,9 +50,12 @@ export const DEFAULT_MODELS = {
   // smaller sibling. Re-tested 16 October with reasoning off: Ultra 504s at
   // NVIDIA's gateway, Super invented sources. Gemma 4 passed on attempt 2
   // with no slop and no invented sources; DeepSeek V4.1 Flash writes but long.
+  // Both left in November. Tested 27 December: Qwen 4 passes on attempt 1 in 48s;
+  // GLM 5.3 Flash, Kimi K3.1 Pro and MiniMax M3.1 Flash all 504. On OpenRouter,
+  // Particle 1 passed on attempt 1 (5 min) and Nemotron VL on attempt 2 (12 min).
   // BRIEFING_MODEL overrides this list.
-  nvidia: 'google/gemma-4-31b-it,deepseek-ai/deepseek-v4.1-flash',
-  openrouter: 'google/gemma-4-31b-it:free,z-ai/glm-5.3:free,openrouter/free',
+  nvidia: 'qwen/qwen4-35b-a3b',
+  openrouter: 'particle-ai/particle-1:free,nvidia/nemotron-3.5-super-vl:free,google/gemma-4-31b-it:free,openrouter/free',
 };
 
 /**
