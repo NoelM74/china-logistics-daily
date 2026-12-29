@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-29",
+  "title": "US-China tariff truce extended to July 2027",
+  "metaDescription": "Washington and Beijing extend the tariff suspension to July 2027. Yantian hits 17 million TEU. Unity Line adds a second ship on the China-Russia run.",
+  "bottomLine": "The US and China have agreed to extend their tariff truce to July 2027, giving sellers who ship into the US a rate-planning window of at least 18 months. Yantian terminal in Shenzhen surpassed 17 million TEU for the first time, capping a year in which Chinese ports kept growing despite tariffs. Unity Line added a second containership on its China-Russia Far East route, connecting Ningbo and Shanghai to Vladivostok and Vostochny.",
+  "stories": [
+    {
+      "headline": "Tariff truce extended to July 2027, locking in rates for 18 months",
+      "tldr": "The US and China have extended their tariff suspension to July 2027, the second extension since the original Busan truce in October 2025.",
+      "whatHappened": "The United States and China have agreed to extend the suspension of tariffs between the two countries to July 2027, according to the Journal of Commerce. This is the second extension since Presidents Trump and Xi agreed to the original trade truce in Busan, South Korea, in October 2025.\n\nThe announcement came at a delicate moment, with China having just completed its own trade barrier investigations into US practices while holding back its findings.\n\nNo new tariff rates or changes to existing duty levels were announced as part of the extension.",
+      "whyItMatters": "If you ship into the US, you can now plan with a degree of certainty you have not had since 2025. The truce running to July 2027 means your landed cost per unit stays predictable for at least 18 months. That changes how you negotiate with suppliers, how you set retail prices, and whether you commit to longer purchase orders.\n\nSellers running thin margins on US-bound FBA shipments benefit most. Every tariff escalation in the past two years has forced either price increases or margin cuts. This extension removes that variable from your Q1 and Q2 2027 planning.\n\nThe risk is complacency. Two extensions does not mean the underlying trade dispute is resolved. If you are building a three-year plan, you still need a contingency for what happens when this truce expires.",
+      "hotTake": "I would use this window to lock in supplier pricing for at least two quarters. The truce gives you cover, but it does not give you a permanent solution. If you are still routing through third countries to avoid tariffs, now is the time to calculate whether the direct route has become cheaper.",
+      "actions": [
+        "Model your Q1-Q2 2027 landed costs using current tariff rates under the truce, not speculative future rates.",
+        "Review any third-country routing arrangements and price them against direct US shipment under the extended truce.",
+        "Lock supplier pricing for at least the next two quarters while tariff certainty holds."
+      ],
+      "sourceUrl": "https://joc.com/article/us-china-agree-to-extend-tariff-truce-to-july-2027-6345982",
+      "sourceName": "JOC / Journal of Commerce",
+      "tags": [
+        "tariffs-duties",
+        "sea-freight",
+        "sourcing"
+      ]
+    },
+    {
+      "headline": "Yantian passes 17 million TEU, Shenzhen port capacity keeps expanding",
+      "tldr": "Hutchison's Yantian terminal in Shenzhen exceeded 17 million TEU in 2026, the first Shenzhen terminal to reach that mark.",
+      "whatHappened": "Hutchison Ports Yantian in Shenzhen surpassed 17 million TEU in annual throughput for 2026, becoming the first single container terminal in the city to hit that milestone. The terminal crossed 15 million TEU in 2024 and 16 million TEU in 2025.\n\nDuring August, Yantian set a monthly record by handling over 1.6 million TEU. On 2 October, the New Hamburg Express from Hapag-Lloyd loaded and unloaded 28,684 TEU, a single-ship record for Chinese ports.\n\nYantian added seven remote-controlled quay cranes this year, opened 10 new inland ports, and added 15 APEC-related shipping routes. Hutchison received a licence in August for the Yantian Port East Operation Area.",
+      "whyItMatters": "For anyone shipping out of Shenzhen, Yantian's growth means more capacity and more sailings on lanes you use. If you ship from Guangdong to the US West Coast or Europe, the additional 15 APEC routes and the expanded East Operation Area should translate into more frequency and better transit options.\n\nThe 10 new inland ports matter if you are sourcing from factories outside the Pearl River Delta. Better rail and barge connections from Yantian cut the time your cargo spends getting to the quay. That means shorter overall lead times and fewer surprises when a carrier skips a port.\n\nIf you have been pricing in Yantian congestion risk, the automation investment and new crane capacity suggest that risk is declining. Check whether your forwarder is actually booking at Yantian or defaulting to Nansha.",
+      "hotTake": "Yantian's growth story is the one piece of 2026 that is genuinely good news for Shenzhen-based sellers. More capacity, more routes, more automation. I would push my forwarder to quote Yantian specifically rather than accepting a generic Shenzhen departure.",
+      "actions": [
+        "Ask your forwarder for Yantian-specific quotes on your top three lanes and compare against Nansha or Shekou.",
+        "Check whether any of the 15 new APEC routes connect to your destination market and switch if they offer better transit."
+      ],
+      "sourceUrl": "https://maritime-executive.com/article/chinese-ports-continue-to-record-large-container-volume-increases",
+      "sourceName": "The Maritime Executive",
+      "tags": [
+        "ports-congestion",
+        "sea-freight",
+        "peak-season"
+      ]
+    },
+    {
+      "headline": "Unity Line adds second ship on China-Russia Far East route",
+      "tldr": "Unity Line has deployed a second containership connecting Ningbo and Shanghai directly to Vladivostok and Vostochny.",
+      "whatHappened": "Russian container shipping operator Unity Line has expanded its network between China and the Russian Far East with the deployment of a second containership, according to Container News. The expanded network features separate connections from both Ningbo and Shanghai to the Russian ports of Vladivostok and Vostochny.\n\nOne vessel operates a fortnightly service from Ningbo. The second ship extends the network to cover Shanghai as well, giving sellers two gateway cities and two Russian destination ports to choose from.",
+      "whyItMatters": "If you ship to Russia or the broader CIS market, this expansion gives you more sailings and more origin options. The fortnightly Ningbo service combined with a Shanghai connection means you have at least two weekly departures instead of one, which cuts your waiting time for a booking.\n\nFor sellers who diversified away from Russia after 2022, this route matters because it represents growing direct container capacity on a lane that was previously underserved. If you sell on Ozon or Wildberries, or you fulfil through Russian 3PLs, more sailings from Ningbo and Shanghai means shorter lead times and fewer rollovers.\n\nThe practical limitation is that Vladivostok and Vostochny serve the Russian Far East. If your warehouse or customer base is in Moscow or St Petersburg, you will still need inland rail or road connections from these ports.",
+      "hotTake": "More capacity on the China-Russia lane is good for anyone still trading there. Two gateway ports and two destinations gives you flexibility to avoid a congested Vladivostok by routing through Vostochny. I would test both ports on your next shipment.",
+      "actions": [
+        "If you ship to Russia, request Unity Line schedules from both Ningbo and Shanghai and compare transit times to Vladivostok versus Vostochny.",
+        "Check inland rail connections from both Russian ports to your fulfilment centre or warehouse before committing to a route."
+      ],
+      "sourceUrl": "https://container-news.com/unity-line-expands-china-russia-service-with-second-containership",
+      "sourceName": "Container News",
+      "tags": [
+        "sea-freight",
+        "sourcing",
+        "ports-congestion",
+        "peak-season"
+      ]
+    }
+  ],
+  "contentHooks": [
+    "The tariff truce extension to July 2027 is the most useful thing Washington and Beijing have done for sellers in two years.",
+    "Everyone watches Shanghai port numbers, but Yantian's 17 million TEU is the real story for Shenzhen-based sellers.",
+    "If you are still routing through Vietnam to avoid US tariffs, price the direct route now that the truce runs to 2027.",
+    "Two tariff extensions in 14 months does not mean the trade war is over. It means the pause holds.",
+    "Yantian set a single-ship record of 28,684 TEU. The ships getting bigger, but are your forwarders booking the right sailings?",
+    "The China-Russia container lane is getting more capacity. If you exited Russia in 2022, the maths may have changed.",
+    "15 new APEC shipping routes added at Yantian this year. Most sellers have not noticed.",
+    "Your landed cost per unit just got predictable for 18 months. Use that to negotiate harder with suppliers.",
+    "Yantian added 10 inland ports this year. If you source outside the Pearl River Delta, your factory-to-port time just dropped.",
+    "The tariff truce gives you certainty. It does not give you a strategy. Plan for what happens after July 2027.",
+    "Automation at Chinese ports is working. Yantian added seven remote-controlled quay cranes and throughput kept climbing.",
+    "Unity Line's second ship on the China-Russia route means two gateway cities instead of one. More choice, fewer rollovers."
+  ],
+  "faq": [
+    {
+      "question": "What does the US-China tariff truce extension to July 2027 mean for my shipping costs?",
+      "answer": "The tariff truce extension means current US import duty rates on Chinese goods stay in place until at least July 2027. No new tariff increases or changes to existing rates were announced. If you ship into the US, your landed cost per unit should remain stable through Q1 and Q2 2027. Use this window to lock supplier pricing and plan purchase orders with confidence, but keep a contingency plan for post-July 2027 scenarios."
+    },
+    {
+      "question": "Is Yantian port less congested than Nansha or Shekou for shipping from Shenzhen?",
+      "answer": "Yantian handled over 17 million TEU in 2026 and invested heavily in automation, adding seven remote-controlled quay cranes and 10 new inland ports. The terminal's growth suggests capacity is keeping pace with demand. However, congestion depends on the week and the carrier. Ask your forwarder for current berth wait times at Yantian versus Nansha or Shekou before switching your bookings."
+    },
+    {
+      "question": "Can I ship containers from Ningbo to Russia instead of going through European ports?",
+      "answer": "Yes. Unity Line now operates a fortnightly containership service from Ningbo to Vladivostok and Vostochny, with a second ship adding Shanghai as an origin port. This gives you direct container capacity on the China-Russia Far East lane. If your fulfilment centre is in western Russia, you will need inland rail or road connections from these Far East ports to reach Moscow or St Petersburg."
+    },
+    {
+      "question": "How long does the US-China tariff truce last and what happens when it expires?",
+      "answer": "The current tariff truce runs to July 2027. It is the second extension since the original agreement in Busan in October 2025. What happens after July 2027 depends on negotiations between the two governments. No one can guarantee the truce will be extended again. Build a contingency into any plan that extends beyond mid-2027, especially if you rely on thin margins on US-bound shipments."
+    },
+    {
+      "question": "Should I switch my Shenzhen shipments from Nansha to Yantian port?",
+      "answer": "Yantian added 15 APEC-related shipping routes and 10 new inland ports in 2026, which may give you better sailings to your destination market. The terminal also received a licence for its East Operation Area in August, which should increase capacity further. Request Yantian-specific quotes from your forwarder and compare transit times and rates against your current Nansha or Shekou bookings before switching."
+    }
+  ],
+  "generatedAt": "2026-12-29T00:39:08.201Z",
+  "model": "qwen/qwen4-35b-a3b",
+  "sourceCount": 17
+}
