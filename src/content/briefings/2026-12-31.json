@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-31",
+  "title": "Carriers burn ships to Cape as rates climb into 2027",
+  "metaDescription": "Container rates rose again before year-end, a car carrier was hit off Fujairah, and air freight stays tight. What it means for your China shipments.",
+  "bottomLine": "Container freight rates strengthened across major benchmarks into the close of 2026, while the Red Sea stays shut and ships keep burning the extra capacity on the Cape of Good Hope. A Chinese car carrier lost around 3,000 vehicles to a projectile strike off Fujairah. Trans-Pacific air freight demand stays firm through 2027 on datacentre hardware. Budget for higher freight into Q1.",
+  "stories": [
+    {
+      "headline": "Car carrier hit off Fujairah with around 3,000 vehicles aboard",
+      "tldr": "A projectile struck the car carrier YT Victory at anchor off Fujairah on 30 December, damaging a ship loaded with about 3,000 cars.",
+      "whatHappened": "At about 0700 GMT on Wednesday 30 December, the Panama-flagged vehicle carrier YT Victory was hit by an unidentified projectile while at anchor roughly five nautical miles off Fujairah, UAE. UKMTO confirmed the strike and reported a fire onboard. Third-party analysts identified the vessel from footage and AIS data.\n\nAIS data from Pole Star Global suggests the ship loaded about 3,000 cars at Fuzhou and arrived at Fujairah on 27 December, then stayed at anchor without offloading. The vessel has since dropped off AIS. First responders used a helicopter to reach the ship and the crew was evacuated.",
+      "whyItMatters": "If you move vehicles, or components shipped inside vehicles, on the Gulf lane, this is the event that changes your insurance conversation this week. Around 3,000 cars were on board at the time of the strike, and the hull took a hole below the waterline with fire in the interior. That is a constructive total loss profile, not a dent-and-scrape.\n\nSellers shipping auto parts into the Gulf should assume war-risk premiums climb and that underwriters will start asking harder questions about anchorage waiting times at Fujairah. If your goods travel on ro-ro decks through the Gulf, ask your forwarder whether your cargo policy carries a war-risk extension, and what the declared value covers when the vessel sits at anchor rather than alongside a berth.\n\nFor everyone else, this adds another reason the Middle East corridor carries a risk premium on top of the Cape diversion already inflating Asia-Europe freight.",
+      "hotTake": "I would not wait for the marine insurance market to catch up with this one. If you have cargo booked into Fujairah in January, call your underwriter before the vessel sails. A projectile strike at anchor, with the ship still loaded, is the kind of loss that turns a routine claims conversation into a coverage dispute. War-risk cover is cheap against a full deck of cars.",
+      "actions": [
+        "Check whether your Gulf-bound cargo policy includes war-risk cover, and get the wording in writing before you book January sailings.",
+        "Ask your forwarder for the current war-risk surcharge on Gulf lanes and budget for it in your landed cost model.",
+        "If you ship vehicles or vehicle parts through Fujairah, hold backup routing options through Jebel Ali or via a Cape transhipment."
+      ],
+      "sourceUrl": "https://maritime-executive.com/article/chinese-car-carrier-hit-and-damaged-off-fujairah",
+      "sourceName": "The Maritime Executive",
+      "tags": [
+        "sea-freight",
+        "ports-congestion",
+        "fuel-surcharges"
+      ]
+    },
+    {
+      "headline": "Freight rates keep climbing as orderbook hits record highs for 2027",
+      "tldr": "Container freight rates rose across major benchmarks before year-end, while the global orderbook reaches historically high levels.",
+      "whatHappened": "Container freight rates continued to strengthen across several major benchmarks towards the end of 2026, with the three Chinese freight indexes and the Freightos Baltic Index recording gains. The NYSHEX Freight Index showed stronger upward momentum on Asia-North Europe and a recovery on Asia-US West Coast.\n\nSeparately, Hellenic Shipping News reported that the global container orderbook has grown to historically high levels, led by a wave of ultra-large container vessel orders. COSCO Shipping Lines ordered 12 vessels of 21,700 TEU each from Shanghai Waigaoqiao Shipbuilding at USD 224 million apiece, with delivery scheduled for 2028-30.",
+      "whyItMatters": "If you are budgeting for Q1 2027 freight, the direction of travel is clear: rates went up again before the year closed. The three Chinese freight indexes and the FBX all recorded gains in the final week. That matters because most sellers lock their Q1 freight budgets in January, and the rates they will see in early January are already higher than the rates they saw in November.\n\nThe orderbook story is the counterweight. Shipowners have ordered heavily, and those vessels arrive in 2028-30. That is far enough out that it does not help your Q1 cash flow, but it tells you carriers are confident demand holds. They will not discount aggressively into a year of strong contracted volumes.\n\nFor sellers on Asia-Europe lanes, the Cape of Good Hope routing keeps eating capacity. For Asia-US West Coast, the NYSHEX index showed recovery, which means spot rates there are finding a floor.",
+      "hotTake": "I would lock Q1 contract rates now if your forwarder is offering them. Everyone in this industry knows the orderbook is heavy and that rates will eventually crack when those newbuilds hit the water. That crack is a 2028 or 2029 problem. Your problem is January, and January rates are going up, not down.",
+      "actions": [
+        "Ask your forwarder for Q1 2027 contract rates this week, before the Chinese New Year booking rush starts.",
+        "Build a 10-15% freight cost buffer into your Q1 landed cost calculations on Asia-Europe and Asia-US West Coast lanes.",
+        "If you have Q1 inventory already in production, pull forward your booking timeline by one week to avoid peak-season space crunches."
+      ],
+      "sourceUrl": "https://hellenicshippingnews.com/containers-strong-freight-rates-and-rising-newbuilding-activity-fuel-oversupply-concerns",
+      "sourceName": "Hellenic Shipping News",
+      "tags": [
+        "sea-freight",
+        "fuel-surcharges",
+        "peak-season"
+      ]
+    },
+    {
+      "headline": "Trans-Pacific air freight stays tight through 2027 on datacentre demand",
+      "tldr": "Hyperscaler investment in North America keeps trans-Pacific air freight demand strong through 2027, squeezing capacity for everyone else.",
+      "whatHappened": "Continued investment in North America by hyperscalers is expected to keep trans-Pacific air freight demand growth strong through 2027, according to analysts cited by JOC. The volume is unlikely to reach the levels seen in 2026, but demand remains elevated.\n\nThe AI hardware buildout continues to absorb belly and freighter capacity on the route. Datacentre equipment, servers, networking hardware and cooling components all move by air, and the contracts are long enough to lock in carrier capacity well ahead of other shippers.",
+      "whyItMatters": "If you ship by air from China to the US, you are competing for space against hyperscalers who sign multi-year block space agreements. That is the structural problem. The capacity is not disappearing, but it is being claimed before the spot market even opens. For a seller moving consumer electronics or high-value lightweight goods on the trans-Pacific air lane, this means you pay more and you wait longer for allocation.\n\nThe analysts expect 2027 volumes to moderate slightly from 2026 peaks, which gives you a sliver of hope. But moderate does not mean normal. Every percentage point of demand that hyperscalers absorb is a percentage point that does not show up as available space for your shipment.\n\nSellers who rely on air freight for FBA inbound to the US should be thinking about shifting more volume to ocean now, or accepting that their air freight costs will stay elevated well into 2027.",
+      "hotTake": "If you are still quoting air freight for anything that can go by sea, stop. The trans-Pacific air lane is being eaten alive by datacentre hardware contracts, and you are the small shipper left bidding for the scraps. Move your heavy, non-urgent inventory to ocean and save the air lane for genuine emergencies and high-margin, low-volume SKUs.",
+      "actions": [
+        "Audit your current air freight spend and identify any shipments that could shift to ocean without hurting your sales timeline.",
+        "Request air freight rate quotes for Q1 2027 now and compare them against your 2026 actuals to see the real cost increase.",
+        "If you use FBA inbound, check whether Amazon's placement fees make ocean-to-US-west still cheaper than air even with longer transit."
+      ],
+      "sourceUrl": "https://joc.com/article/moderating-ai-demand-continues-to-soak-up-air-freight-capacity-6346333",
+      "sourceName": "JOC / Journal of Commerce",
+      "tags": [
+        "air-freight",
+        "amazon-fba",
+        "peak-season"
+      ]
+    },
+    {
+      "headline": "SuperLink China Direct road-air corridor opens Vietnam to global markets",
+      "tldr": "Hacis launched a road-air cargo corridor from Hanoi using the Single E-lock Scheme, with plans to extend to other Southeast Asian markets.",
+      "whatHappened": "Hacis, a Hong Kong-based logistics group, has expanded its SuperLink China Direct service into Vietnam following a pilot shipment from Hanoi. Bert Ng, Director of Hacis, spoke at ALMAC 2026 in Hong Kong about the road-air cargo corridor and the role of the Single E-lock Scheme in facilitating cross-border cargo movements between China and Vietnam.\n\nThe service uses Vietnamese logistics partner U&I Logistics Corporation for ground operations. Hacis is exploring customs coordination, cargo visibility, transit times and return-leg cargo opportunities, and plans to extend the service to other Southeast Asian markets.",
+      "whyItMatters": "If you manufacture in Guangdong or southern China and sell into ASEAN markets, this corridor gives you an alternative to pure sea freight for time-sensitive goods moving between China and Vietnam. The road-air model, with sealed containers moving by truck and then air, compresses transit times compared to ocean, without the full cost of direct air freight.\n\nFor sellers who have been watching supply chains shift into Vietnam, this matters because it creates a logistics bridge that connects Chinese manufacturing to Vietnamese assembly and onward distribution. If your supplier is moving production steps into Vietnam for tariff or cost reasons, having a working logistics corridor from the Chinese factory floor to Vietnamese warehouses reduces the friction of that transition.\n\nThe Single E-lock Scheme, which uses electronic seals on containers to track cross-border movements, could also simplify customs clearance between China and Vietnam, cutting dwell time at the border.",
+      "hotTake": "I think this is worth watching but not betting on yet. A pilot shipment is a pilot shipment. The corridor sounds well designed, but the real test is whether transit times and costs hold up at volume, and whether Vietnamese customs actually cooperate when things go wrong. I would keep an eye on Q1 2027 performance data before shifting any freight onto it.",
+      "actions": [
+        "If you manufacture in southern China and have Vietnam-based assembly or fulfilment, ask your forwarder whether SuperLink China Direct is available for your lanes.",
+        "Track transit time and cost comparisons between this corridor and your current sea or air routing for China-Vietnam shipments.",
+        "Monitor Hacis' expansion plans into other Southeast Asian markets, as the model could extend to Thailand, Malaysia or Cambodia."
+      ],
+      "sourceUrl": "https://stattimes.com/videos/hacis-bert-ng-on-how-superlink-china-direct-connects-vietnam-to-global-markets-almac-2026-12964427",
+      "sourceName": "The STAT Trade Times",
+      "tags": [
+        "sourcing",
+        "sea-freight",
+        "air-freight"
+      ]
+    }
+  ],
+  "contentHooks": [
+    "A car carrier with 3,000 vehicles just got hit by a projectile at anchor, and your insurance policy might not cover it.",
+    "Container rates went up again before the year closed, and the newbuild wave that should fix capacity does not arrive until 2028.",
+    "Hyperscalers are eating trans-Pacific air freight capacity, and small sellers are paying the price for datacentre buildouts.",
+    "The Red Sea is still shut, and every week that stays closed burns another chunk of global container capacity on the Cape of Good Hope.",
+    "If your Q1 freight budget assumes rates will soften after the holidays, you need to rebuild that budget now.",
+    "Vietnam is becoming a logistics bridge, not just a manufacturing alternative, and the SuperLink corridor is an early signal.",
+    "War-risk premiums on Gulf lanes are about to move, and most sellers have not factored them into their landed cost models.",
+    "The container orderbook is at record highs, which sounds bullish until you realise those ships arrive two years from now.",
+    "Air freight from China to the US is being reserved by cloud companies years in advance. You are bidding for leftovers.",
+    "Every percentage point of freight rate increase in Q1 comes directly out of your margin on low-value, high-volume products.",
+    "Chinese New Year booking season starts in weeks, and the rates you see in early January set the tone for your entire quarter.",
+    "Sellers who locked freight contracts in November are winning. Sellers who waited are already paying more."
+  ],
+  "faq": [
+    {
+      "question": "Are container freight rates from China going up in January 2027?",
+      "answer": "Yes, expect them to be higher than December levels. The three Chinese freight indexes and the Freightos Baltic Index all recorded gains in the final week of 2026. The NYSHEX index showed upward momentum on Asia-North Europe and recovery on Asia-US West Coast. The Red Sea remains closed, keeping capacity tight on the longer Cape of Good Hope routing. Lock Q1 contract rates before the Chinese New Year booking rush."
+    },
+    {
+      "question": "How does the Fujairah car carrier attack affect shipping insurance for goods from China?",
+      "answer": "It will push war-risk premiums higher on Gulf lanes and make underwriters more scrutinising about anchorage conditions. The YT Victory was struck at anchor five nautical miles off Fujairah on 30 December 2026 with about 3,000 vehicles aboard. If your cargo transits the Gulf, check whether your policy includes war-risk cover and get the wording confirmed in writing before booking January sailings."
+    },
+    {
+      "question": "Why is air freight from China to the US so expensive and hard to book?",
+      "answer": "Hyperscalers building data centres in North America have locked up trans-Pacific air freight capacity through long-term block space agreements that extend into 2027. Server, networking and cooling hardware moves by air, and those contracts claim capacity before the spot market opens. Analysts expect 2027 volumes to moderate slightly from 2026 peaks but remain elevated. Shift non-urgent inventory to ocean and reserve air for high-margin, time-critical shipments."
+    },
+    {
+      "question": "What is the SuperLink China Direct corridor and does it matter for my business?",
+      "answer": "SuperLink China Direct is a road-air cargo service launched by Hacis from Hanoi, using the Single E-lock Scheme for sealed cross-border container movements between China and Vietnam. Vietnamese partner U&I Logistics handles ground operations. It matters if you manufacture in southern China and assemble or distribute through Vietnam, as it offers a middle ground between sea freight cost and air freight speed. It is still at pilot stage."
+    }
+  ],
+  "generatedAt": "2026-12-30T22:16:53.683Z",
+  "model": "qwen/qwen4-35b-a3b",
+  "sourceCount": 17
+}
