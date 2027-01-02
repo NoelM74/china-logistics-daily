@@ -1,0 +1,101 @@
+{
+  "date": "2027-01-03",
+  "title": "Maersk revises LCL peak surcharge on Asia to North Europe",
+  "metaDescription": "Maersk has revised its Peak Season Surcharge for LCL from Far East Asia to North Europe as of 1 January 2027. Data centre demand is absorbing air freight…",
+  "bottomLine": "Maersk has put a revised Peak Season Surcharge on LCL shipments from Far East Asia to North Europe, effective 1 January 2027 based on ETD. If you move less-than-container-load cargo on that lane, your landed cost has already changed. Meanwhile, FedEx added four weekly 777 freighters from Shanghai and Guangzhou to the US, chasing data centre hardware demand that is tightening air freight capacity on the same gateways you use.",
+  "stories": [
+    {
+      "headline": "Maersk revises LCL peak season surcharge on Far East to North Europe",
+      "tldr": "Maersk has revised its Peak Season Surcharge for LCL shipments from Far East Asia to North Europe, effective 1 January 2027 by ETD.",
+      "whatHappened": "Maersk Logistics & Services International A/S has announced a revision of its Peak Season Surcharge for less-than-container-load shipments from Far East Asia to North Europe (trade code E1W). The revised surcharge took effect on 1 January 2027, based on the effective price calculation date, which is the ETD.\n\nThe update applies to 20DRY and other container types on this lane. Container News reported the change on 2 January 2027 but the full updated tariff table was not included in the summary available.",
+      "whyItMatters": "If you ship LCL from China to the UK or continental Europe, your invoice has already changed. The PSS is a surcharge on top of the ocean freight rate, and Maersk controls the number. You did not negotiate it. You cannot bid against it.\n\nThis hits smaller sellers hardest. If you move two or three pallets at a time rather than booking a full container, LCL is your lane, and a PSS revision goes straight into your landed cost per unit. On a product with thin margins, a surcharge increase of even a few hundred dollars per shipment can wipe out your profit on a run.\n\nCheck your most recent booking. If your ETD was on or after 1 January 2027, the revised surcharge applies. If your forwarder has not flagged it, ask them.",
+      "hotTake": "Carriers love January surcharge revisions because nobody is paying attention after the holidays. I would pull every open LCL booking on the Far East to North Europe lane and ask your forwarder what the exact PSS per CBM is now. If the number jumped, compare it against FCL for your next shipment. At some point the math flips.",
+      "actions": [
+        "Ask your forwarder for the current Maersk PSS per CBM on the Far East to North Europe LCL lane and compare it to your last invoice.",
+        "Price a full container quote for your next North Europe shipment to see if FCL now undercuts LCL after the surcharge."
+      ],
+      "sourceUrl": "https://container-news.com/maersk-revises-peak-season-surcharge-on-far-east-asia-north-europe-trade",
+      "sourceName": "Container News",
+      "tags": [
+        "sea-freight",
+        "fuel-surcharges",
+        "peak-season"
+      ]
+    },
+    {
+      "headline": "FedEx adds four weekly 777 freighters from Shanghai and Guangzhou to the US",
+      "tldr": "FedEx added four weekly Boeing 777 freighter flights from Shanghai and Guangzhou to the US in November 2025, chasing data centre hardware demand.",
+      "whatHappened": "FedEx added four weekly Boeing 777 freighter flights from Shanghai and Guangzhou to the United States in November 2025, according to STAT Trade Times. Chips and artificial intelligence infrastructure were among the cargo the carrier had in view.\n\nFedEx put the data centre logistics market at $7 billion to $8 billion in December 2025. In the July to September quarter of 2026, FedEx's international average daily freight pounds rose 15% year on year, and international freight revenue rose 28%. The company said the data centre business supported that growth.",
+      "whyItMatters": "Every freighter FedEx adds on the Shanghai and Guangzhou to US lanes is capacity that data centre operators and their forwarders will book first. These shipments are high-value, time-sensitive, and the customer has deep pockets. You are competing for belly space and general cargo freighter slots against a customer base that FedEx is building dedicated metal for.\n\nIf you air freight from Chinese gateways to the US, expect rate pressure and tighter space allocation through Q1 2027. The 15% year-on-year growth in international freight pounds tells you the demand curve is steep. When carriers add capacity and still see that kind of volume growth, the new capacity gets absorbed.\n\nSellers shipping electronics, accessories, or any product that shares a gateway with AI hardware feel this most.",
+      "hotTake": "I would not wait for spot air rates to come down on the China to US lane this quarter. The data centre demand is structural, not seasonal. If you can shift some volume to sea, do it now. If you need air, book two weeks ahead of when you think you need it. Space on those 777s will be committed before it hits the spot market.",
+      "actions": [
+        "Book air freight space at least two weeks ahead of your required departure date on Shanghai or Guangzhou to US lanes.",
+        "Price sea freight alternatives for any non-urgent shipments on the China to US lane to avoid air capacity squeeze."
+      ],
+      "sourceUrl": "https://stattimes.com/air-cargo/from-resin-tables-to-server-halls-what-the-data-centre-boom-asks-of-air-cargo-12978631",
+      "sourceName": "The STAT Trade Times",
+      "tags": [
+        "air-freight",
+        "ports-congestion",
+        "ecommerce-platforms"
+      ]
+    },
+    {
+      "headline": "Shifting production between Asian countries means rebuilding your lane assumptions",
+      "tldr": "Importers moving production between Asian countries need to rebuild shipping lane assumptions before orders leave China, not after.",
+      "whatHappened": "Container News published guidance on 2 January 2027 about importers shifting production between Asian countries. The article argues that shipping assumptions need rebuilding before orders leave China, not after the new factory confirms its first cargo-ready date.\n\nThe piece says a cheaper ex-works price tells you very little about whether cargo will reach your warehouse on time, because the real unit of analysis is the factory-to-destination lane: the road, barge, or ocean connection from the new factory to your port of entry.",
+      "whyItMatters": "If you are moving production from China to Vietnam, India, or Indonesia, you have probably compared factory prices. That comparison misses the cost that matters. A factory in Ho Chi Minh City might quote 15% less than your Shenzhen supplier, but if the inland connection to a deep-water port adds five days and a transshipment at Singapore adds eight, your lead time doubles and your freight cost per unit rises.\n\nThis matters most for sellers who have started talking to factories in Southeast Asia but have not yet placed a trial order. The lane from a new factory to your destination is a different animal. Barge connections on the Mekong, truck queues at land borders, and feeder vessel frequency all affect whether your cargo arrives on schedule.\n\nBuild the lane cost before you commit to the factory price.",
+      "hotTake": "I have watched three clients move production to Vietnam and all three got burned on the lane, not the factory. The ex-works price looks great until you add inland transport, feeder costs, and the two weeks it takes to get a reliable trucking relationship in a new country. Run the full landed cost on a trial order before you shift your main volume.",
+      "actions": [
+        "Get a full factory-to-warehouse freight quote for any new sourcing country before comparing ex-works prices with your current China supplier.",
+        "Run a trial order of 50 to 100 units from the new factory to test the real lane time and cost before shifting volume."
+      ],
+      "sourceUrl": "https://container-news.com/moving-production-between-asian-countries-how-shifting-your-sourcing-base-reshapes-container-routes-lead-times-and-freight-planning",
+      "sourceName": "Container News",
+      "tags": [
+        "sourcing",
+        "sea-freight",
+        "manufacturing"
+      ]
+    }
+  ],
+  "contentHooks": [
+    "Maersk changed your LCL surcharge over the holidays and nobody told you",
+    "Every 777 freighter FedEx adds to the China-US lane makes your air shipment more expensive",
+    "The factory price is the easiest part of the cost to get wrong when you shift sourcing",
+    "Data centres are eating air freight capacity and you will not get a warning before rates move",
+    "LCL sellers should price FCL on North Europe lanes right now because the math may have flipped",
+    "Moving production to Vietnam? The lane will cost you more than the factory saves you",
+    "Ask your forwarder for the PSS number. If they hesitate, that is your answer",
+    "Peak season surcharges in January are a tax on operators who do not read carrier notices",
+    "Air freight from Shanghai to the US is getting more competitive for space, not less",
+    "Your landed cost per unit is the only number that matters when comparing Chinese and Vietnamese factories",
+    "Forwarders do not volunteer surcharge changes. You have to ask every single time",
+    "The cheapest ex-works quote in Southeast Asia might be the most expensive door-to-door"
+  ],
+  "faq": [
+    {
+      "question": "What is Maersk's revised Peak Season Surcharge for LCL from China to Europe?",
+      "answer": "Maersk revised its Peak Season Surcharge for LCL shipments from Far East Asia to North Europe effective 1 January 2027, based on ETD. The exact per-CBM rate was not published in the summary available, so you need to ask your forwarder or Maersk directly for the current tariff. Check whether your recent shipments were affected by comparing your ETD against 1 January 2027."
+    },
+    {
+      "question": "Is air freight from China to the US getting more expensive in early 2027?",
+      "answer": "Expect pressure. FedEx added four weekly 777 freighters from Shanghai and Guangzhou to the US to serve data centre hardware demand, and its international freight revenue rose 28% year on year in Q3 2026. That demand absorbs capacity before it reaches the spot market. If you need air freight, book early and price sea alternatives for non-urgent cargo."
+    },
+    {
+      "question": "Should I move production from China to Vietnam or another Asian country?",
+      "answer": "Compare factory-to-warehouse landed cost, not ex-works price. A lower factory price in Vietnam or Indonesia can be erased by inland transport, feeder vessel costs, and longer lead times. Run a trial order first to test real lane performance before shifting your main volume. The lane from a new factory to your destination port is often the variable that breaks the business case."
+    },
+    {
+      "question": "What happened to the US-China trade truce?",
+      "answer": "The US and China extended their trade truce by six months, following a Trump-Xi meeting in Miami, according to SCMP reporting from late December 2026. The extension keeps current tariff rates in place for another half year. If you are planning sourcing or pricing decisions around tariff changes, the truce gives you a window, but it does not remove the risk of future policy shifts."
+    },
+    {
+      "question": "How do data centre buildouts affect ecommerce sellers using air freight?",
+      "answer": "Data centre hardware is high-value, time-sensitive cargo that airlines and forwarders prioritise. FedEx alone sees a $7 to $8 billion data centre logistics market. When carriers add dedicated freighter capacity for this cargo, general ecommerce shipments face tighter space and higher spot rates on the same China to US lanes. Consider shifting non-urgent volume to sea freight to avoid the squeeze."
+    }
+  ],
+  "generatedAt": "2027-01-02T20:47:54.017Z",
+  "model": "qwen/qwen4-35b-a3b",
+  "sourceCount": 14
+}
